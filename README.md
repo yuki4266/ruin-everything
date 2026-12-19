@@ -2,6 +2,8 @@
 
 # Ruin Everything
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-yuki4266-ruin-everything-56f30afc/badge.svg)](https://www.tensorblock.co/mcp/servers/github-yuki4266-ruin-everything-56f30afc)
+
 ### Give your agent the browser. Get your time back.
 
 **Your agent clicks. Ruin keeps the work moving.**
